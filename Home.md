@@ -1,4 +1,4 @@
 ![](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/DCEGbrain.png) Image of the "DCEG brain" having part of its cognitive tissue differential activation (red) by external stimuli  ...
 
 # Files
- All data and code in this [interactive visualization](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/12bb71db008958531bb3786b825f84a2/raw/59c4aea161a02dd34e938d14a22d20bf4bbea098/tensorsTitleAbstract20250408_config.json)interactive visualization is available in the public domain We'll start by listing the files and how they were created.
+ All data and code in this [interactive visualization](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/12bb71db008958531bb3786b825f84a2/raw/59c4aea161a02dd34e938d14a22d20bf4bbea098/tensorsTitleAbstract20250408_config.json) are available in the public domain with open source. We'll start by listing the 3 key datafiles and how they were created.
