@@ -1,1 +1,2 @@
-![](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/DCEGbrain.png)Welcome to the pubCloud wiki!
+![](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/DCEGbrain.png) image of the DCEG brain having part of its cognitive tissue (red) activated by external stimuli  ...
+ 
