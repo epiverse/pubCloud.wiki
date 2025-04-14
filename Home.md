@@ -7,6 +7,6 @@
 pubCloud = await (await import('https://epiverse.github.io/pubCloud/pubCloud.mjs'))
 ```
 
-## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv) 
+## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv)
 
 List of the PMIDs of each of the 3,075 research papers considered, all published by researchers at DCEG in the last 5 years.
