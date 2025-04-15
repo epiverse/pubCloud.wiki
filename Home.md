@@ -9,9 +9,5 @@ pubCloud = await (await import('https://epiverse.github.io/pubCloud/pubCloud.mjs
 
 ## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv)
 
-List of the PMIDs of each of the 3,075 research papers considered, all published by researchers at DCEG in the last 5 years.
-
-Of the raw grand total of 3438 reports, 3075 were parsed unambiguasly. Future wrangling work could increase this number, for example, by relying on [MEDLINE](https://support.edifix.com/support/solutions/articles/1000080355-what-is-medline-format-#:~:text=MEDLINE%20format%20is%20a%20tagged,MEDLINE%20format%20as%20an%20input) as a format.
-
-The PMIds of the unabiquously parsed reports can be found at [raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json)
+Click on the link above to get the list of PMIDs of each of the 3,075 research papers parsed unambiguously, all published by researchers at DCEG in the last 5 years.Of the raw grand total of 3438 reports, 3075 were parsed unambiguously. Future wrangling work could increase this number, for example, by relying on [MEDLINE](https://support.edifix.com/support/solutions/articles/1000080355-what-is-medline-format-#:~:text=MEDLINE%20format%20is%20a%20tagged,MEDLINE%20format%20as%20an%20input) as a format.The PMIds of the unambiguously parsed reports can be found at [raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json)
 
