@@ -3,8 +3,25 @@
 # Files
  All data and code in this [interactive visualization](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/a83e3a9a9dfe6d897c66762b529245f3/raw/5335e754ed4651c9250fd69d592a9a7aa0d5e8b4/tensorConfig.json) are available in the [public domain with open source](https://github.com/epiverse/pubCloud). This documentation is organized by detailing the generation of each of the **3 key data files** and how they were created: 1) Array of txt; 2) array of tensors created from that text; 3) array of annotations. The SDK was written in JavaScript, packaged as as ES6 modules:
 
+## The SDK
 ```javascript
 pubCloud = await (await import('https://epiverse.github.io/pubCloud/pubCloud.mjs'))
+```
+## The config file
+```javascript
+{
+  "embeddings": [
+    {
+      "tensorName": "metaBranch",
+      "tensorShape": [
+        3075,
+        768
+      ],
+      "tensorPath": "https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/tensorsTitleAbstract20250408.tsv",
+      "metadataPath": "https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/metaBranch.tsv"
+    }
+  ]
+}
 ```
 
 ## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv)
