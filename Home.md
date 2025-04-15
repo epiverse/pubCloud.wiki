@@ -27,6 +27,10 @@ pubCloud = await (await import('https://epiverse.github.io/pubCloud/pubCloud.mjs
 
 [projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/a83e3a9a9dfe6d897c66762b529245f3/raw/5335e754ed4651c9250fd69d592a9a7aa0d5e8b4/tensorConfig.json](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/a83e3a9a9dfe6d897c66762b529245f3/raw/5335e754ed4651c9250fd69d592a9a7aa0d5e8b4/tensorConfig.json)
 
+## See live tensor and metadata files:
+
+[observablehq.com/@almeidajonas/pubcloud](https://observablehq.com/@almeidajonas/pubcloud)
+
 ## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv)
 
 Click on the link above to get the list of PMIDs of each of the 3,075 research papers parsed unambiguously, all published by researchers at DCEG in the last 5 years.Of the raw grand total of 3438 reports, 3075 were parsed unambiguously. Future wrangling work could increase this number, for example, by relying on [MEDLINE](https://support.edifix.com/support/solutions/articles/1000080355-what-is-medline-format-#:~:text=MEDLINE%20format%20is%20a%20tagged,MEDLINE%20format%20as%20an%20input) as a format.The PMIds of the unambiguously parsed reports can be found at [raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/keyPmids.json)
