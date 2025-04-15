@@ -23,6 +23,9 @@ pubCloud = await (await import('https://epiverse.github.io/pubCloud/pubCloud.mjs
   ]
 }
 ```
+## projecting the config file
+
+[projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/a83e3a9a9dfe6d897c66762b529245f3/raw/5335e754ed4651c9250fd69d592a9a7aa0d5e8b4/tensorConfig.json](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/a83e3a9a9dfe6d897c66762b529245f3/raw/5335e754ed4651c9250fd69d592a9a7aa0d5e8b4/tensorConfig.json)
 
 ## [1. List of the PMIDs](https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/5%20years%20data%20publications.tsv)
 
